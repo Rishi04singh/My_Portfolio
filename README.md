@@ -16,10 +16,8 @@
 ## 📸 Preview
 
 <p align="center">
-<img src="assets/preview.png" width="100%" alt="Portfolio Preview"/>
+<img src="./Screenshots/readme.png" width="100%" alt="Portfolio Preview"/>
 </p>
-
-> 📌 Replace `assets/preview.png` with your homepage screenshot.
 
 ---
 
