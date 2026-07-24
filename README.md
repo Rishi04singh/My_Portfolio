@@ -8,7 +8,7 @@
 </p>
 
 <h3 align="center">
-✨ A modern, responsive and interactive portfolio showcasing my projects, skills and journey as a developer.
+✨ A modern, responsive and interactive portfolio showcasing my projects, skills and journey as a developer.  
 </h3>
 
 ---
